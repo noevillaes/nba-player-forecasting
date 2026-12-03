@@ -1,0 +1,4 @@
+fecha,gameId,local,visitante,pts_local,pts_local_q10,pts_local_q90,pts_visita,pts_visita_q10,pts_visita_q90,total,spread,prob_local,generado,pts_local_solo,pts_visita_solo,total_solo,spread_solo,prob_local_solo,mercado_spread_local,mercado_total,mercado_prob_local,mercado_fuente
+2026-12-03,22600337,Heat,Wizards,121.0,105.5,136.5,110.5,95.0,126.0,231.5,10.5,0.785,2026-12-03 15:08,121.3,110.6,231.9,10.7,0.809,-10.5,231.5,0.7845555555555556,mediana de 9 casas
+2026-12-03,22600338,Bulls,Cavaliers,116.2,100.9,131.8,120.8,105.2,136.2,237.0,-4.6,0.388,2026-12-03 15:08,116.6,119.3,235.9,-2.6,0.405,4.5,237.0,0.38755555555555554,mediana de 9 casas
+2026-12-03,22600340,Trail Blazers,Jazz,118.0,102.5,133.5,107.5,92.0,123.0,225.5,10.5,0.777,2026-12-03 15:08,118.0,107.7,225.7,10.3,0.8,-10.5,225.5,0.777,DraftKings (mañana)

@@ -1,0 +1,17 @@
+fecha,campeon,objetivo,jugadores,MAE_campeon,MAE_retador,cambio_pct,promovido
+2026-12-01,v4,numMinutes,2101,4.3025,4.2934,-0.2117,False
+2026-12-01,v4,points,2101,4.296,4.287,-0.2105,False
+2026-12-01,v4,reboundsTotal,2101,1.7834,1.783,-0.0267,False
+2026-12-01,v4,reboundsOffensive,2101,0.8248,0.8215,-0.4039,False
+2026-12-01,v4,reboundsDefensive,2101,1.4555,1.4564,0.0654,False
+2026-12-01,v4,assists,2101,1.2727,1.2727,0.0,False
+2026-12-01,v4,steals,2101,0.6292,0.634,0.7564,False
+2026-12-01,v4,blocks,2101,0.3789,0.3793,0.1256,False
+2026-12-01,v4,turnovers,2101,0.8234,0.8348,1.3873,False
+2026-12-01,v4,foulsPersonal,2101,1.0305,1.0238,-0.6467,False
+2026-12-01,v4,fieldGoalsMade,2101,1.6411,1.6426,0.087,False
+2026-12-01,v4,fieldGoalsAttempted,2101,2.5631,2.5626,-0.0186,False
+2026-12-01,v4,threePointersMade,2101,0.8315,0.832,0.0572,False
+2026-12-01,v4,threePointersAttempted,2101,1.3989,1.4036,0.3403,False
+2026-12-01,v4,freeThrowsMade,2101,1.1433,1.1461,0.2498,False
+2026-12-01,v4,freeThrowsAttempted,2101,1.4412,1.4407,-0.033,False
