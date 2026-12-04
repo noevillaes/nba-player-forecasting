@@ -1,19 +1,19 @@
 {
-  "ajustado": "2026-12-03T21:08+00:00",
+  "ajustado": "2026-12-04T17:55+00:00",
   "lineas": "mañana",
-  "partidos": 124,
-  "jugadores": 2698,
+  "partidos": 132,
+  "jugadores": 2856,
   "peso_modelo": {
     "spread": 0.0,
     "total": 0.0,
     "prob": 0.0
   },
-  "lambda_jugadores": 0.5,
+  "lambda_jugadores": 0.25,
   "mae_puntos_por_lambda": {
-    "0": 4.3613,
-    "0.25": 4.3609,
-    "0.5": 4.3608,
-    "0.75": 4.3611,
-    "1.0": 4.3616
+    "0": 4.3679,
+    "0.25": 4.3677,
+    "0.5": 4.3677,
+    "0.75": 4.3681,
+    "1.0": 4.3687
   }
 }

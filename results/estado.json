@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-03",
-  "corrida": "2026-12-03T15:08-06:00",
-  "partidos_hoy": 3,
-  "hora_hoy": "2026-12-03T19:30:00-05:00",
-  "siguiente": "2026-12-04",
+  "fecha": "2026-12-04",
+  "corrida": "2026-12-04T11:55-06:00",
+  "partidos_hoy": 2,
+  "hora_hoy": "2026-12-04T19:00:00-05:00",
+  "siguiente": "2026-12-05",
   "partidos_siguiente": 2,
-  "hora_siguiente": "2026-12-04T19:00:00-05:00"
+  "hora_siguiente": "2026-12-05T19:30:00-05:00"
 }
