@@ -1593,82 +1593,307 @@ fecha,gameId,local,visitante,inicio_utc,casa,casa_nombre,spread_local,total,ml_l
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betmgm,BetMGM,2.5,208.5,120.0,-140.0,0.438,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betmgm,BetMGM,2.5,207.5,125.0,-150.0,0.426,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betmgm,BetMGM,2.5,207.5,125.0,-150.0,0.426,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betmgm,BetMGM,,206.5,170.0,-210.0,0.353,mañana,2026-12-06T00:27+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betonlineag,BetOnline.ag,3.0,205.5,,,,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betonlineag,BetOnline.ag,2.5,206.0,,,,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betonlineag,BetOnline.ag,2.5,208.0,,,,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betonlineag,BetOnline.ag,2.5,207.5,,,,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betonlineag,BetOnline.ag,2.5,207.5,,,,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betonlineag,BetOnline.ag,5.0,205.5,170.0,-195.0,0.359,mañana,2026-12-06T00:27+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betrivers,BetRivers,4.5,206.5,155.0,-195.0,0.372,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betrivers,BetRivers,4.5,206.5,155.0,-195.0,0.372,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betrivers,BetRivers,4.5,206.5,140.0,-175.0,0.396,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betrivers,BetRivers,4.5,206.5,116.0,-143.0,0.44,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betrivers,BetRivers,2.5,208.5,116.0,-141.0,0.442,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betrivers,BetRivers,2.5,208.5,128.0,-155.0,0.419,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,betrivers,BetRivers,5.5,206.5,170.0,-210.0,0.353,mañana,2026-12-06T00:27+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,bovada,Bovada,2.5,208.5,115.0,-135.0,0.447,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,bovada,Bovada,2.5,207.5,130.0,-150.0,0.42,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,bovada,Bovada,2.5,207.5,130.0,-150.0,0.42,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,bovada,Bovada,5.0,205.5,170.0,-200.0,0.357,mañana,2026-12-06T00:27+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,draftkings,DraftKings,4.5,205.5,146.0,-174.0,0.39,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,draftkings,DraftKings,3.5,205.5,146.0,-174.0,0.39,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,draftkings,DraftKings,2.5,205.5,146.0,-174.0,0.39,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,draftkings,DraftKings,2.5,208.5,114.0,-135.0,0.449,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,draftkings,DraftKings,2.5,207.5,124.0,-148.0,0.428,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,draftkings,DraftKings,2.5,207.5,124.0,-148.0,0.428,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,draftkings,DraftKings,5.5,205.5,165.0,-197.0,0.363,mañana,2026-12-06T00:27+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,espnbet,theScore Bet,4.5,205.5,150.0,-175.0,0.386,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,espnbet,theScore Bet,3.5,205.5,150.0,-175.0,0.386,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,espnbet,theScore Bet,2.5,206.5,150.0,-175.0,0.386,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,espnbet,theScore Bet,2.5,208.5,115.0,-135.0,0.447,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,espnbet,theScore Bet,2.5,207.5,125.0,-145.0,0.429,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,espnbet,theScore Bet,2.5,207.5,125.0,-145.0,0.429,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,espnbet,theScore Bet,5.5,205.5,165.0,-195.0,0.363,mañana,2026-12-06T00:27+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,fanduel,FanDuel,4.5,206.5,164.0,-196.0,0.364,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,fanduel,FanDuel,4.5,206.5,164.0,-196.0,0.364,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,fanduel,FanDuel,3.5,206.5,130.0,-154.0,0.418,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,fanduel,FanDuel,2.5,208.5,124.0,-146.0,0.429,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,fanduel,FanDuel,2.5,207.5,124.0,-146.0,0.429,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,fanduel,FanDuel,2.5,207.5,126.0,-148.0,0.426,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,fanduel,FanDuel,5.5,206.5,180.0,-215.0,0.344,mañana,2026-12-06T00:27+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,hardrockbet,Hard Rock Bet,2.5,205.5,145.0,-175.0,0.391,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,hardrockbet,Hard Rock Bet,2.5,208.5,105.0,-125.0,0.468,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,hardrockbet,Hard Rock Bet,2.5,207.5,125.0,-150.0,0.426,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,hardrockbet,Hard Rock Bet,2.5,207.5,125.0,-150.0,0.426,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,hardrockbet,Hard Rock Bet,5.5,205.5,175.0,-210.0,0.349,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:40:00Z,pinnacle,Pinnacle,5.5,206.0,168.0,-184.0,0.365,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,betmgm,BetMGM,,206.5,170.0,-210.0,0.353,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,betonlineag,BetOnline.ag,5.0,205.5,170.0,-195.0,0.359,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,betrivers,BetRivers,4.5,206.5,155.0,-190.0,0.374,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,bovada,Bovada,4.5,206.0,155.0,-180.0,0.379,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,draftkings,DraftKings,5.5,205.5,165.0,-197.0,0.363,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,espnbet,theScore Bet,5.5,205.5,165.0,-195.0,0.363,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,fanduel,FanDuel,5.5,206.5,166.0,-198.0,0.361,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,hardrockbet,Hard Rock Bet,5.5,205.5,165.0,-200.0,0.361,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Pistons,Celtics,2026-12-06T00:43:00Z,pinnacle,Pinnacle,5.5,206.0,166.0,-182.0,0.368,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betmgm,BetMGM,-6.5,226.5,-235.0,190.0,0.67,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betmgm,BetMGM,-4.5,224.5,-210.0,170.0,0.647,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betmgm,BetMGM,-4.5,224.5,-190.0,160.0,0.63,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betmgm,BetMGM,-4.5,224.5,-200.0,165.0,0.639,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betmgm,BetMGM,-3.5,222.5,-165.0,138.0,0.597,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betmgm,BetMGM,-3.5,222.5,-165.0,138.0,0.597,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betonlineag,BetOnline.ag,-5.5,225.0,,,,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betonlineag,BetOnline.ag,-4.5,224.5,,,,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betonlineag,BetOnline.ag,-4.5,224.5,,,,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betonlineag,BetOnline.ag,-4.5,224.5,,,,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betonlineag,BetOnline.ag,-4.5,224.5,,,,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betonlineag,BetOnline.ag,-4.0,223.0,-163.0,143.0,0.601,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betonlineag,BetOnline.ag,-4.0,223.0,-163.0,143.0,0.601,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-5.5,226.5,-235.0,185.0,0.667,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-6.5,226.5,-240.0,185.0,0.668,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-6.5,226.5,-240.0,185.0,0.668,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-6.5,226.5,-240.0,185.0,0.668,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-5.5,225.5,-200.0,165.0,0.639,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-5.5,225.5,-200.0,165.0,0.639,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-3.5,221.5,-175.0,143.0,0.607,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,betrivers,BetRivers,-3.5,222.5,-180.0,145.0,0.612,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,bovada,Bovada,-5.5,224.5,-230.0,190.0,0.669,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,bovada,Bovada,-4.5,224.5,-220.0,180.0,0.658,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,bovada,Bovada,-4.5,224.5,-220.0,180.0,0.658,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,bovada,Bovada,-4.0,222.5,-170.0,145.0,0.607,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,bovada,Bovada,-4.0,222.5,-170.0,145.0,0.607,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-5.5,226.5,-224.0,186.0,0.664,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-5.5,225.5,-217.0,180.0,0.657,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-5.5,224.5,-217.0,180.0,0.657,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-5.5,224.5,-217.0,180.0,0.657,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-4.5,224.5,-205.0,171.0,0.646,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-4.5,224.5,-205.0,171.0,0.646,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-3.5,222.5,-170.0,142.0,0.604,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,draftkings,DraftKings,-3.5,222.5,-170.0,142.0,0.604,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-5.5,226.5,-225.0,190.0,0.668,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-5.5,225.5,-215.0,180.0,0.656,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-5.5,224.5,-215.0,180.0,0.656,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-5.5,224.5,-215.0,180.0,0.656,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-4.5,224.5,-210.0,175.0,0.651,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-4.5,224.5,-210.0,175.0,0.651,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-3.5,222.5,-165.0,140.0,0.599,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,espnbet,theScore Bet,-3.5,222.5,-165.0,140.0,0.599,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-6.5,226.5,-240.0,198.0,0.678,mañana,2026-11-29T18:24+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-6.5,226.5,-215.0,180.0,0.656,mañana,2026-11-30T22:10+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-6.5,226.5,-215.0,180.0,0.656,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-6.5,226.5,-215.0,180.0,0.656,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-4.5,224.5,-186.0,156.0,0.625,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-4.5,224.5,-198.0,166.0,0.639,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-4.5,223.5,-166.0,140.0,0.6,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,fanduel,FanDuel,-4.5,223.5,-166.0,140.0,0.6,mañana,2026-12-06T00:40+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,hardrockbet,Hard Rock Bet,-5.5,224.5,-220.0,180.0,0.658,mañana,2026-12-01T17:19+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,hardrockbet,Hard Rock Bet,-4.5,224.5,-220.0,180.0,0.658,mañana,2026-12-02T21:00+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,hardrockbet,Hard Rock Bet,-4.5,224.5,-195.0,160.0,0.632,mañana,2026-12-03T21:08+00:00
 2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,hardrockbet,Hard Rock Bet,-4.5,224.5,-200.0,165.0,0.639,mañana,2026-12-04T17:55+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,hardrockbet,Hard Rock Bet,-4.5,223.5,-180.0,150.0,0.616,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,hardrockbet,Hard Rock Bet,-4.5,223.5,-180.0,150.0,0.616,mañana,2026-12-06T00:40+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,pinnacle,Pinnacle,-4.0,223.0,-159.0,146.0,0.602,mañana,2026-12-06T00:27+00:00
+2026-12-05,,Blazers,Grizzlies,2026-12-06T03:10:00Z,pinnacle,Pinnacle,-4.0,223.0,-159.0,146.0,0.602,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betmgm,BetMGM,-9.5,220.5,-400.0,310.0,0.766,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betmgm,BetMGM,-9.5,220.5,-400.0,310.0,0.766,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betmgm,BetMGM,-9.5,221.5,-450.0,340.0,0.783,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betonlineag,BetOnline.ag,-10.0,220.0,,,,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betonlineag,BetOnline.ag,-10.0,220.0,,,,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betonlineag,BetOnline.ag,-9.5,221.5,-430.0,337.0,0.78,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betrivers,BetRivers,-9.5,221.5,-435.0,325.0,0.776,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betrivers,BetRivers,-9.5,221.5,-435.0,325.0,0.776,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,betrivers,BetRivers,-9.5,221.5,-420.0,320.0,0.772,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,bovada,Bovada,-9.5,220.5,-490.0,355.0,0.791,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,bovada,Bovada,-9.5,220.5,-490.0,355.0,0.791,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,bovada,Bovada,-9.5,221.5,-430.0,320.0,0.773,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,draftkings,DraftKings,-9.5,220.5,-410.0,322.0,0.772,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,draftkings,DraftKings,-9.5,220.5,-410.0,322.0,0.772,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,draftkings,DraftKings,-9.5,221.5,-437.0,340.0,0.782,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,espnbet,theScore Bet,-9.5,220.5,-425.0,320.0,0.773,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,espnbet,theScore Bet,-9.5,220.5,-425.0,320.0,0.773,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,espnbet,theScore Bet,-9.5,221.5,-450.0,340.0,0.783,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,fanduel,FanDuel,-9.5,220.5,-390.0,310.0,0.765,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,fanduel,FanDuel,-9.5,220.5,-390.0,310.0,0.765,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,fanduel,FanDuel,-9.5,220.5,-450.0,350.0,0.786,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,hardrockbet,Hard Rock Bet,-9.5,220.5,-400.0,325.0,0.773,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,hardrockbet,Hard Rock Bet,-9.5,220.5,-400.0,325.0,0.773,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,hardrockbet,Hard Rock Bet,-9.5,221.5,-475.0,350.0,0.788,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Rockets,Suns,2026-12-06T20:40:00Z,pinnacle,Pinnacle,-9.5,221.5,-405.0,337.0,0.778,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betmgm,BetMGM,-3.5,229.5,-160.0,135.0,0.591,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betmgm,BetMGM,-3.5,229.5,-160.0,135.0,0.591,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betmgm,BetMGM,-3.5,230.5,-150.0,125.0,0.574,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betonlineag,BetOnline.ag,-3.5,229.5,,,,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betonlineag,BetOnline.ag,-3.5,229.5,,,,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betonlineag,BetOnline.ag,-3.0,230.0,-145.0,125.0,0.571,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betrivers,BetRivers,-2.5,232.5,-175.0,138.0,0.602,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betrivers,BetRivers,-2.5,232.5,-175.0,138.0,0.602,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,betrivers,BetRivers,-2.5,231.5,-143.0,118.0,0.562,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,bovada,Bovada,-3.5,229.5,-165.0,140.0,0.599,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,bovada,Bovada,-3.5,229.5,-165.0,140.0,0.599,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,bovada,Bovada,-3.0,231.0,-145.0,125.0,0.571,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,draftkings,DraftKings,-3.5,229.5,-162.0,136.0,0.593,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,draftkings,DraftKings,-3.5,229.5,-162.0,136.0,0.593,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,draftkings,DraftKings,-2.5,231.5,-148.0,125.0,0.573,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,espnbet,theScore Bet,-3.5,229.5,-155.0,135.0,0.588,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,espnbet,theScore Bet,-3.5,229.5,-155.0,135.0,0.588,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,espnbet,theScore Bet,-2.5,231.5,-145.0,125.0,0.571,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,fanduel,FanDuel,-3.5,231.5,-154.0,130.0,0.582,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,fanduel,FanDuel,-3.5,231.5,-154.0,130.0,0.582,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,fanduel,FanDuel,-3.5,230.5,-148.0,126.0,0.574,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,hardrockbet,Hard Rock Bet,-3.5,230.5,-155.0,125.0,0.578,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,hardrockbet,Hard Rock Bet,-3.5,230.5,-155.0,125.0,0.578,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,hardrockbet,Hard Rock Bet,-2.5,230.5,-145.0,125.0,0.571,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Jazz,Bucks,2026-12-06T22:10:00Z,pinnacle,Pinnacle,-3.0,230.5,-140.0,127.0,0.57,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betmgm,BetMGM,-2.5,222.5,-135.0,110.0,0.547,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betmgm,BetMGM,-2.5,222.5,-135.0,110.0,0.547,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betmgm,BetMGM,1.5,221.5,-108.0,-110.0,0.498,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betonlineag,BetOnline.ag,-2.0,222.0,,,,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betonlineag,BetOnline.ag,-2.0,222.0,,,,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betonlineag,BetOnline.ag,-1.0,221.5,-108.0,-112.0,0.496,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betrivers,BetRivers,-2.5,223.5,-136.0,112.0,0.55,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betrivers,BetRivers,-2.5,223.5,-136.0,112.0,0.55,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,betrivers,BetRivers,-1.5,221.5,-122.0,100.0,0.524,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,bovada,Bovada,-1.5,221.5,-135.0,115.0,0.553,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,bovada,Bovada,-1.5,221.5,-135.0,115.0,0.553,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,bovada,Bovada,-1.0,221.5,-115.0,-105.0,0.511,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,draftkings,DraftKings,-1.5,221.5,-134.0,113.0,0.549,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,draftkings,DraftKings,-1.5,221.5,-134.0,113.0,0.549,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,draftkings,DraftKings,-1.5,221.5,-109.0,-109.0,0.5,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,espnbet,theScore Bet,-1.5,221.5,-130.0,110.0,0.543,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,espnbet,theScore Bet,-1.5,221.5,-130.0,110.0,0.543,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,espnbet,theScore Bet,-1.5,221.5,-115.0,-105.0,0.511,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,fanduel,FanDuel,-2.5,221.5,-126.0,108.0,0.537,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,fanduel,FanDuel,-2.5,221.5,-126.0,108.0,0.537,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,fanduel,FanDuel,-1.5,221.5,-108.0,-108.0,0.5,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,hardrockbet,Hard Rock Bet,-2.5,221.5,-135.0,115.0,0.553,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,hardrockbet,Hard Rock Bet,-2.5,221.5,-135.0,115.0,0.553,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,hardrockbet,Hard Rock Bet,-1.5,221.5,-110.0,-110.0,0.5,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Cavaliers,Magic,2026-12-06T23:10:00Z,pinnacle,Pinnacle,-1.0,222.0,-109.0,-103.0,0.507,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betmgm,BetMGM,-11.5,216.5,-525.0,400.0,0.808,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betmgm,BetMGM,-11.5,216.5,-525.0,400.0,0.808,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betmgm,BetMGM,-10.5,216.5,-450.0,360.0,0.79,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betonlineag,BetOnline.ag,-11.5,216.5,,,,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betonlineag,BetOnline.ag,-11.5,216.5,,,,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betonlineag,BetOnline.ag,-10.5,216.5,-460.0,358.0,0.79,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betrivers,BetRivers,-11.5,216.5,-560.0,400.0,0.809,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betrivers,BetRivers,-11.5,216.5,-560.0,400.0,0.809,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,betrivers,BetRivers,-10.5,216.5,-480.0,360.0,0.792,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,bovada,Bovada,-11.5,216.5,-600.0,425.0,0.818,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,bovada,Bovada,-11.5,216.5,-585.0,410.0,0.813,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,bovada,Bovada,-10.5,216.5,-470.0,345.0,0.786,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,draftkings,DraftKings,-11.5,216.5,-530.0,401.0,0.808,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,draftkings,DraftKings,-11.5,216.5,-497.0,380.0,0.8,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,draftkings,DraftKings,-10.5,217.5,-468.0,361.0,0.792,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,espnbet,theScore Bet,-11.5,217.5,-550.0,380.0,0.802,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,espnbet,theScore Bet,-11.5,217.5,-500.0,360.0,0.793,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,espnbet,theScore Bet,-10.5,217.5,-500.0,360.0,0.793,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,fanduel,FanDuel,-11.5,215.5,-510.0,390.0,0.804,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,fanduel,FanDuel,-11.5,216.5,-490.0,380.0,0.799,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,fanduel,FanDuel,-10.5,216.5,-480.0,370.0,0.795,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,hardrockbet,Hard Rock Bet,-11.5,215.5,-575.0,425.0,0.817,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,hardrockbet,Hard Rock Bet,-11.5,216.5,-550.0,425.0,0.816,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,hardrockbet,Hard Rock Bet,-10.5,216.5,-500.0,375.0,0.798,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Knicks,Wizards,2026-12-06T23:10:00Z,pinnacle,Pinnacle,-10.5,216.0,-455.0,359.0,0.79,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betmgm,BetMGM,2.5,224.5,115.0,-140.0,0.444,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betmgm,BetMGM,2.5,224.5,115.0,-140.0,0.444,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betmgm,BetMGM,-1.5,223.5,-120.0,100.0,0.522,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betonlineag,BetOnline.ag,2.5,224.5,,,,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betonlineag,BetOnline.ag,2.5,224.5,,,,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betonlineag,BetOnline.ag,-2.0,223.0,-123.0,103.0,0.528,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betrivers,BetRivers,2.5,224.5,123.0,-148.0,0.429,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betrivers,BetRivers,2.5,224.5,123.0,-148.0,0.429,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,betrivers,BetRivers,0.5,222.5,-112.0,-109.0,0.503,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,bovada,Bovada,2.5,224.5,120.0,-140.0,0.438,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,bovada,Bovada,2.5,224.5,120.0,-140.0,0.438,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,bovada,Bovada,-1.0,223.5,-115.0,-105.0,0.511,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,draftkings,DraftKings,2.5,224.5,115.0,-136.0,0.447,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,draftkings,DraftKings,2.5,224.5,115.0,-136.0,0.447,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,draftkings,DraftKings,-1.5,224.5,-117.0,-101.0,0.518,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,espnbet,theScore Bet,2.5,224.5,115.0,-135.0,0.447,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,espnbet,theScore Bet,2.5,224.5,115.0,-135.0,0.447,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,espnbet,theScore Bet,-1.5,223.5,-120.0,100.0,0.522,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,fanduel,FanDuel,2.5,223.5,118.0,-138.0,0.442,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,fanduel,FanDuel,2.5,223.5,118.0,-138.0,0.442,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,fanduel,FanDuel,-1.5,222.5,-116.0,-102.0,0.515,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,hardrockbet,Hard Rock Bet,2.5,223.5,115.0,-135.0,0.447,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,hardrockbet,Hard Rock Bet,2.5,223.5,115.0,-135.0,0.447,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,hardrockbet,Hard Rock Bet,-1.5,223.5,-115.0,-105.0,0.511,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Thunder,Lakers,2026-12-07T00:10:00Z,pinnacle,Pinnacle,-1.0,222.5,-111.0,100.0,0.513,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,betmgm,BetMGM,-7.5,220.5,-285.0,230.0,0.71,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,betmgm,BetMGM,-7.5,220.5,-285.0,230.0,0.71,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,betmgm,BetMGM,-8.5,217.5,-350.0,275.0,0.745,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,betonlineag,BetOnline.ag,-8.0,217.0,-320.0,260.0,0.733,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,betrivers,BetRivers,-7.5,219.5,-286.0,225.0,0.707,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,betrivers,BetRivers,-7.5,219.5,-286.0,225.0,0.707,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,betrivers,BetRivers,-8.5,217.5,-345.0,265.0,0.739,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,bovada,Bovada,-6.5,220.5,-275.0,225.0,0.704,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,bovada,Bovada,-6.5,220.5,-275.0,225.0,0.704,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,bovada,Bovada,-8.5,217.5,-320.0,260.0,0.733,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,draftkings,DraftKings,-6.5,220.5,-277.0,227.0,0.706,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,draftkings,DraftKings,-6.5,220.5,-277.0,227.0,0.706,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,draftkings,DraftKings,-8.5,217.5,-337.0,271.0,0.741,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,espnbet,theScore Bet,-7.5,220.5,-275.0,225.0,0.704,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,espnbet,theScore Bet,-7.5,220.5,-275.0,225.0,0.704,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,espnbet,theScore Bet,-8.5,217.5,-340.0,270.0,0.741,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,fanduel,FanDuel,-7.5,220.5,-295.0,240.0,0.717,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,fanduel,FanDuel,-7.5,220.5,-295.0,240.0,0.717,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,fanduel,FanDuel,-8.5,217.5,-340.0,275.0,0.743,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,hardrockbet,Hard Rock Bet,-7.5,219.5,-275.0,230.0,0.708,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,hardrockbet,Hard Rock Bet,-7.5,219.5,-275.0,230.0,0.708,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,hardrockbet,Hard Rock Bet,-8.5,216.5,-350.0,275.0,0.745,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Timberwolves,Clippers,2026-12-07T00:10:00Z,pinnacle,Pinnacle,-8.5,217.0,-329.0,280.0,0.745,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betmgm,BetMGM,-14.5,228.5,-800.0,625.0,0.866,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betmgm,BetMGM,-14.5,228.5,-800.0,625.0,0.866,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betmgm,BetMGM,-14.5,230.5,-900.0,675.0,0.875,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betonlineag,BetOnline.ag,-14.5,228.0,,,,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betonlineag,BetOnline.ag,-14.5,228.0,,,,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betonlineag,BetOnline.ag,-14.0,230.0,-900.0,613.0,0.865,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betrivers,BetRivers,-13.5,227.5,-770.0,510.0,0.844,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betrivers,BetRivers,-13.5,227.5,-770.0,510.0,0.844,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,betrivers,BetRivers,-14.5,230.5,-770.0,525.0,0.847,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,bovada,Bovada,-14.5,228.5,-950.0,600.0,0.864,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,bovada,Bovada,-14.5,228.5,-950.0,600.0,0.864,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,bovada,Bovada,-14.0,230.5,-900.0,575.0,0.859,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,draftkings,DraftKings,-14.5,228.5,-840.0,580.0,0.859,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,draftkings,DraftKings,-14.5,228.5,-840.0,580.0,0.859,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,draftkings,DraftKings,-14.5,230.5,-890.0,600.0,0.863,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,espnbet,theScore Bet,-14.5,228.5,-1000.0,600.0,0.864,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,espnbet,theScore Bet,-14.5,228.5,-1000.0,600.0,0.864,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,espnbet,theScore Bet,-14.5,230.5,-1000.0,600.0,0.864,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,fanduel,FanDuel,-14.5,228.5,-770.0,540.0,0.85,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,fanduel,FanDuel,-14.5,228.5,-770.0,540.0,0.85,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,fanduel,FanDuel,-13.5,229.5,-900.0,610.0,0.865,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,hardrockbet,Hard Rock Bet,-14.5,228.5,-800.0,550.0,0.852,mañana,2026-12-06T00:27+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,hardrockbet,Hard Rock Bet,-14.5,228.5,-800.0,550.0,0.852,mañana,2026-12-06T00:40+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,hardrockbet,Hard Rock Bet,-14.5,229.5,-950.0,650.0,0.872,mañana,2026-12-06T18:57+00:00
+2026-12-06,,Nuggets,Kings,2026-12-07T02:10:00Z,pinnacle,Pinnacle,-14.0,229.5,-852.0,631.0,0.867,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,betmgm,BetMGM,3.5,213.5,130.0,-155.0,0.417,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,betonlineag,BetOnline.ag,3.5,213.0,,,,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,betrivers,BetRivers,3.5,212.5,130.0,-162.0,0.413,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,bovada,Bovada,3.5,213.5,130.0,-150.0,0.42,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,draftkings,DraftKings,3.5,213.5,124.0,-147.0,0.429,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,espnbet,theScore Bet,3.5,213.5,125.0,-145.0,0.429,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,fanduel,FanDuel,2.5,213.5,134.0,-158.0,0.411,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Hawks,Celtics,2026-12-09T00:10:00Z,hardrockbet,Hard Rock Bet,3.5,213.5,125.0,-155.0,0.422,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,betmgm,BetMGM,,220.5,240.0,-300.0,0.282,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,betonlineag,BetOnline.ag,7.0,220.5,,,,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,betrivers,BetRivers,7.5,216.5,220.0,-286.0,0.297,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,bovada,Bovada,7.5,220.5,255.0,-310.0,0.271,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,draftkings,DraftKings,7.5,220.5,234.0,-287.0,0.288,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,espnbet,theScore Bet,7.5,219.5,230.0,-280.0,0.291,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,fanduel,FanDuel,7.5,219.5,250.0,-310.0,0.274,mañana,2026-12-06T18:57+00:00
+2026-12-08,,Grizzlies,Spurs,2026-12-09T02:40:00Z,hardrockbet,Hard Rock Bet,7.5,219.5,240.0,-300.0,0.282,mañana,2026-12-06T18:57+00:00
 2026-12-25,,Knicks,Spurs,2026-12-25T17:00:00Z,betrivers,BetRivers,-1.0,230.0,-110.0,-110.0,0.5,mañana,2026-11-10T16:33+00:00
 2026-12-25,,Knicks,Spurs,2026-12-25T17:00:00Z,betrivers,BetRivers,-1.0,230.0,-110.0,-110.0,0.5,mañana,2026-11-11T23:31+00:00
 2026-12-25,,Knicks,Spurs,2026-12-25T17:00:00Z,betrivers,BetRivers,-1.0,230.0,-110.0,-110.0,0.5,mañana,2026-11-12T21:45+00:00
